@@ -1,0 +1,19 @@
+{
+  "name": "ad-strategist",
+  "version": "1.0.0",
+  "description": "AI-powered advertising strategy generator for Google Ads and Meta Ads",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "generate": "node dist/main.js"
+  },
+  "keywords": ["ads", "google-ads", "meta-ads", "marketing", "strategy"],
+  "author": "Claude",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
